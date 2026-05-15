@@ -1,0 +1,266 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dhruva Translate | Universal Offline Connection</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;800&family=Inter:wght@300;400;500;700&family=JetBrains+Mono:wght@400;700&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/d3/7.8.5/d3.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/topojson/3.0.2/topojson.min.js"></script>
+</head>
+
+<body>
+    <div class="background-mesh"></div>
+
+    <nav>
+        <div class="logo">
+            <img src="assets/logo.png" alt="Dhruva Translate Logo" class="nav-logo">
+            DHRUVA<span>TRANSLATE</span>
+        </div>
+        <div class="nav-links">
+            <a href="#hero">Mission</a>
+            <a href="#features">Innovation</a>
+            <a href="#security">Security</a>
+            <a href="#requirements">Requirements</a>
+            <a href="#global">Reach</a>
+        </div>
+    </nav>
+
+    <main>
+        <!-- Hero Section -->
+        <section id="hero" class="hero">
+            <div class="hero-content">
+                <div class="premium-badge reveal">NO INTERNET? NO PROBLEM. MEET DHRUVA TRANSLATE.</div>
+                <h1 class="reveal">The World's <span>Global Companion.</span></h1>
+                <p class="reveal">Bridging civilizations and redefining human connection through high-fidelity, offline
+                    AI. Dhruva Translate is your intelligent link to 200+ languages, operating with zero latency and
+                    total data sovereignty.</p>
+                <div class="hero-btns reveal">
+                    <a href="#features" class="btn primary">Witness Innovation</a>
+                    <a href="#security" class="btn secondary">Security Intel</a>
+                </div>
+            </div>
+            <div class="hero-visual reveal">
+                <div class="logo-orb">
+                    <img src="assets/logo.png" alt="Dhruva Logo" class="main-hero-logo">
+                </div>
+            </div>
+        </section>
+
+        <!-- Security & Offline Section -->
+        <section id="security" class="security-section reveal">
+            <div class="section-header">
+                <h2>Security Without Compromise</h2>
+                <p>In an era of cloud-dependency, Dhruva Translate stands as a fortress of privacy. Your data belongs to
+                    you—exclusively and permanently.</p>
+            </div>
+            <div class="security-grid">
+                <div class="security-card glass">
+                    <div class="sec-icon">🔒</div>
+                    <h3>Absolute Local Intelligence</h3>
+                    <p>Our **offline neural engines** run 100% locally on your device. No cloud storage, no data
+                        harvest, and zero vulnerability to network interference.</p>
+                </div>
+                <div class="security-card glass">
+                    <div class="sec-icon">🛡️</div>
+                    <h3>Encrypted P2P Networking</h3>
+                    <p>Real-time conversations utilize a secure peer-to-peer protocol, creating a direct, encrypted link
+                        between users without external servers.</p>
+                </div>
+                <div class="security-card glass">
+                    <div class="sec-icon">💾</div>
+                    <h3>Sovereign Data Control</h3>
+                    <p>Dhruva is built on a "Privacy-by-Design" philosophy. We don't just protect your data; we ensure
+                        it never exists outside your own hardware.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Feature Arsenal Section -->
+        <section id="features" class="features-arsenal">
+            <div class="section-header">
+                <h2>The Pinnacle of Offline AI</h2>
+                <p>A masterclass in linguistic engineering. Explore our complete suite of on-device neural features.</p>
+            </div>
+            <div class="features-grid-detailed">
+                <!-- Translation -->
+                <div class="feat-card glass reveal">
+                    <div class="feat-badge">NEURAL ENGINE</div>
+                    <h3>Translation</h3>
+                    <p>High-accuracy, bidirectional translation for 200+ languages. Context-aware and optimized for
+                        local hardware inference.</p>
+                    <img src="assets/home_screen.jpg" alt="Translation Interface" class="feat-shot">
+                </div>
+                <!-- STT & TTS -->
+                <div class="feat-card glass reveal">
+                    <div class="feat-badge">VOICE INTELLIGENCE</div>
+                    <h3>Speech to Text & TTS</h3>
+                    <p>Real-time voice recognition (STT) and natural voice synthesis (TTS). Communicate fluently with
+                        our offline speech ecosystem.</p>
+                    <img src="assets/walkie_talkie.jpg" alt="Voice Interface" class="feat-shot">
+                </div>
+                <!-- Conversation -->
+                <div class="feat-card glass reveal">
+                    <div class="feat-badge">REAL-TIME</div>
+                    <h3>Conversation Mode</h3>
+                    <p>Engage in fluid, bidirectional dialogue. Our P2P discovery ensures you can connect with anyone
+                        nearby, anywhere in the world.</p>
+                    <img src="assets/conversation_search.jpg" alt="Conversation Discovery" class="feat-shot">
+                </div>
+                <!-- PDF Engine -->
+                <div class="feat-card glass reveal">
+                    <div class="feat-badge">DOCUMENT ARCHITECT</div>
+                    <h3>Advanced PDF Engine</h3>
+                    <p>Translate complex PDFs while preserving structural integrity. Academic and professional study
+                        made borderless.</p>
+                    <img src="assets/pdf_engine.jpg" alt="PDF Translation" class="feat-shot">
+                </div>
+                <!-- Walkie-Talkie -->
+                <div class="feat-card glass reveal">
+                    <div class="feat-badge">RAPID RESPONSE</div>
+                    <h3>Walkie-Talkie Mode</h3>
+                    <p>Engineered for high-speed instructions and field communication. Push-to-talk translation with
+                        instant voice-to-text clarity.</p>
+                    <img src="assets/walkie_talkie.jpg" alt="Walkie Talkie Interface" class="feat-shot">
+                </div>
+                <!-- OCR -->
+                <div class="feat-card glass reveal">
+                    <div class="feat-badge">VISUAL INTELLIGENCE</div>
+                    <h3>Image Scanning (OCR)</h3>
+                    <p> street signs, menus, and manuals instantly. High-precision offline OCR for instant visual
+                        clarity.</p>
+                    <img src="assets/scan_chinese.jpg" alt="OCR Scan" class="feat-shot">
+                </div>
+                <!-- Core Engine -->
+                <div class="feat-card glass reveal center-feat">
+                    <div class="feat-badge">CORE INTELLIGENCE</div>
+                    <h3>Our Offline Neural Engines</h3>
+                    <p>Every feature—Translation, STT, TTS, OCR, and PDF Scanning—is powered by our massive, on-device
+                        neural intelligence.</p>
+                    <div class="tech-stack">
+                        <span>OFFLINE-FIRST</span>
+                        <span>NEURAL NETWORK</span>
+                        <span>SECURE-TUNED</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- System Requirements -->
+        <section id="requirements" class="requirements-section reveal">
+            <div class="section-header">
+                <h2>System Requirements</h2>
+                <p>Engineered for performance. Ensure your hardware is ready for high-fidelity offline AI.</p>
+            </div>
+            <div class="req-grid">
+                <div class="req-card glass">
+                    <div class="req-label">MINIMUM RAM</div>
+                    <div class="req-value">6GB</div>
+                    <p>Ensures smooth operation of core translation and OCR features.</p>
+                </div>
+                <div class="req-card glass highlight">
+                    <div class="req-label">RECOMMENDED RAM</div>
+                    <div class="req-value">8GB+</div>
+                    <p>Optimized for real-time conversation and heavy PDF processing.</p>
+                </div>
+                <div class="req-card glass">
+                    <div class="req-label">ARCHITECTURE</div>
+                    <div class="req-value">ARM64-v8a</div>
+                    <p>Requires 64-bit hardware for neural engine performance.</p>
+                </div>
+                <div class="req-card glass">
+                    <div class="req-label">OS VERSION</div>
+                    <div class="req-value">Android 7.0+</div>
+                    <p>Minimum API level 24 required for advanced security and ML features.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Elegance in Engineering -->
+        <section id="companion" class="interface-section">
+            <div class="interface-container">
+                <div class="showcase-content reveal">
+                    <div class="feature-tag">CENTRAL HUB</div>
+                    <h2>Elegance in Engineering</h2>
+                    <p>Powerful technology hidden behind a sophisticated interface. Access your entire linguistic
+                        arsenal—Translation, STT, TTS, and Scanning—from a single dashboard.</p>
+                    <div class="capability-list">
+                        <div class="cap-item"><span>✓</span> 200+ Language Support</div>
+                        <div class="cap-item"><span>✓</span> Real-time P2P Chat</div>
+                        <div class="cap-item)<span>✓</span> Camera & PDF Scanning</div>
+                        <div class=" cap-item"><span>✓</span> On-Device Neural Processing</div>
+                    </div>
+                </div>
+                <div class="showcase-visual reveal">
+                    <div class="phone-frame">
+                        <img src="assets/home_screen.jpg" alt="Home Interface" class="app-screen">
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- World Map Visualization -->
+        <section id="global" class="map-section">
+            <div class="section-header">
+                <h2>Linguistic Reach: 200+ Languages</h2>
+                <p>Global coverage, local processing. Explore the massive scale of Dhruva's internal intelligence.</p>
+            </div>
+            <div id="wrap" class="glass">
+                <div id="toolbar">
+                    <div class="search-wrap">
+                        <input id="search" type="text" placeholder="Search language…" autocomplete="off" />
+                    </div>
+                    <select id="region-filter">
+                        <option value="all">All regions</option>
+                        <option>Europe</option>
+                        <option>Africa</option>
+                        <option>South Asia</option>
+                        <option>East Asia</option>
+                        <option>Southeast Asia</option>
+                        <option>Middle East</option>
+                        <option>Central Asia</option>
+                        <option>Americas</option>
+                        <option>Pacific</option>
+                    </select>
+                    <select id="script-filter">
+                        <option value="all">All scripts</option>
+                        <option>Latin</option>
+                        <option>Arabic</option>
+                        <option>Cyrillic</option>
+                        <option>Devanagari</option>
+                        <option>Other</option>
+                    </select>
+                    <span id="badge">200 languages</span>
+                </div>
+                <div id="map-outer">
+                    <svg id="map" viewBox="0 0 960 480"></svg>
+                    <div id="tip"></div>
+                    <div id="zoom-btns">
+                        <button class="zbtn" id="zi">+</button>
+                        <button class="zbtn" id="zo">−</button>
+                    </div>
+                    <button id="reset-btn">Reset view</button>
+                </div>
+            </div>
+        </section>
+
+        <!-- Final CTA -->
+        <section class="footer-cta">
+            <div class="cta-box glass">
+                <h2>Understand the World. Securely.</h2>
+                <p>Join the thousands who rely on Dhruva for their global companion. No Internet? No Problem.</p>
+                <div class="footer-bottom">© 2026 Dhruva Tech | Universal Connection, Locally Processed</div>
+            </div>
+        </section>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
